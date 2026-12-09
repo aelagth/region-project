@@ -1,0 +1,17 @@
+# Raw data, credentials and restricted materials must never be committed.
+/data/raw/
+/data/private/
+/data/quarantine/
+/data/cache/
+/data/staging/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+__pycache__/
+*.py[cod]
+.venv/
+.ipynb_checkpoints/

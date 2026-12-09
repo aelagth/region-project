@@ -1,0 +1,35 @@
+{
+  "date_kst": "2026-12-10",
+  "status": "STRUCTURAL_PASS_PARTIAL_NOT_MODEL_READY",
+  "method": "Remote GitHub files reread; row count, missing cells, unique ordered dates/region-period, plausible ranges, and KR sample/history agreement checked; no full source coverage certification.",
+  "files": [
+    {
+      "path": "data/processed/us_policy_target_changes.csv",
+      "row_count": 61,
+      "git_blob_sha": "78a85fb36f1420db7040fcc6c4997d9efab46f14",
+      "sha256": "5f7fef965901858959c59c4c01558a011534685987305d2aa62d66059b5af411",
+      "prior_local_sha256_match": true
+    },
+    {
+      "path": "data/processed/kr_policy_decisions_sample.csv",
+      "row_count": 3,
+      "git_blob_sha": "002d168742b3fc6b2a7ddc21e84fa7c679df603b",
+      "sha256": "e6ed20813b15c7366b61043789819a7ea99c7020c389b8420a6ca4af5b7490ea",
+      "prior_local_sha256_match": true
+    },
+    {
+      "path": "data/processed/kr_grdp_sample.csv",
+      "row_count": 5,
+      "git_blob_sha": "ec7b219a6675eba4a681bca9b0803e269f1057b6",
+      "sha256": "566e21fc959bb7451c438c07e0f2ebedcb1a9a422ee34a3c98e6faacf374bf02",
+      "prior_local_sha256_match": true
+    },
+    {
+      "path": "data/processed/kr_policy_rate_history.csv",
+      "row_count": 63,
+      "git_blob_sha": "0ebd12c04abd23ba1b5552abc56ee7b512ad6a09",
+      "sha256": "c919774ade29fcfa82d428b3d28c6c1809035ef3e3920aa99044421211b3281a",
+      "prior_local_sha256_match": null
+    }
+  ]
+}
